@@ -111,18 +111,24 @@ export const ACHIEVEMENTS_LIST = [
     title: "Codex 48 Hackathon — National Finalist",
     detail: "28th Rank (Among 50 Finalist Teams) • WeCodeCoders (2026)",
     icon: "fa-solid fa-trophy",
+    certificateUrl:
+      "https://drive.google.com/file/d/12x6S3jkW60IP4T1S9Ekhr5VTtggEbMhh/view?usp=drivesdk",
   },
   {
     id: "mern-infoziant",
     title: "MERN Stack Mastery",
     detail: "Course Completion • Infoziant",
     icon: "fa-solid fa-certificate",
+    certificateUrl:
+      "https://drive.google.com/file/d/1AHC9D-McuOdpPSt1DOEU_tt1FJc8VDc8/view?usp=drivesdk",
   },
   {
     id: "aiml-aenexz",
     title: "AI/ML Internship Completion",
     detail: "Aenexz Tech Private Limited",
     icon: "fa-solid fa-award",
+    certificateUrl:
+      "https://drive.google.com/file/d/1QrzPWcnxV3pWRG-NdDQpMKvcvaKkWocj/view?usp=drivesdk",
   },
 ];
 

@@ -58,13 +58,30 @@ export default function Educationjourney() {
             <div className="achievements-stack">
               {ACHIEVEMENTS_LIST.map((item) => (
                 <div key={item.id} className="achievement-card glass-card">
-                  <div className="achievement-icon" aria-hidden="true">
-                    <i className={item.icon}></i>
+                  <div className="achievement-info">
+                    <div className="achievement-icon" aria-hidden="true">
+                      <i className={item.icon}></i>
+                    </div>
+                    <div>
+                      <h4 className="achievement-title">{item.title}</h4>
+                      <p className="achievement-detail">{item.detail}</p>
+                    </div>
                   </div>
-                  <div>
-                    <h4 className="achievement-title">{item.title}</h4>
-                    <p className="achievement-detail">{item.detail}</p>
-                  </div>
+                  {item.certificateUrl && (
+                    <a
+                      href={item.certificateUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-cert-view"
+                      aria-label={`View ${item.title} certificate`}
+                    >
+                      <i
+                        className="fa-solid fa-arrow-up-right-from-square"
+                        aria-hidden="true"
+                      ></i>
+                      <span>View Certificate</span>
+                    </a>
+                  )}
                 </div>
               ))}
             </div>
