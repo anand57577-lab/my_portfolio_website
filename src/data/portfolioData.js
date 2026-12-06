@@ -222,7 +222,7 @@ export const PROJECTS_LIST = [
       "A simple e-commerce application with a web frontend and backend, product and order functionality, and PostgreSQL/Prisma support.",
     technologies: ["Web Frontend", "Backend API", "PostgreSQL", "Prisma"],
     githubUrl: "https://github.com/anand57577-lab/CodeAlpha_Simple_E-commernce_Store",
-    liveUrl: null,
+    liveUrl: "https://aaa-store.onrender.com/",
     image: ecommerceImg,
     visualType: "ecommerce",
   },
