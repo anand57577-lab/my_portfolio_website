@@ -8,6 +8,8 @@ import ecommerceImg from "../assets/ecommerce.png";
 import careerlensImg from "../assets/carrerlens.png";
 import airesumeanalzerImg from "../assets/airesumeanalzer.png";
 import catvsdogImg from "../assets/catvsdog.png";
+import AuraImg from "../assets/Aura.png";
+import MeetlyImg from "../assets/Meetly.png";
 
 export const PROFILE = {
   name: "S Anand",
@@ -194,7 +196,7 @@ export const PROJECTS_LIST = [
     category: "AI & ML",
     description:
       "A resume-intelligence app that classifies resumes, recommends relevant jobs, groups career paths, and analyzes skill gaps using machine-learning models.",
-    technologies: ["Machine Learning", "Resume Classification", "Job Matching", "Skill-Gap Analysis"],
+    technologies: ["Machine Learning","Streamlit","Resume Classification","Job Recommendation"],
     githubUrl: "https://github.com/anand57577-lab/SMARTHIRE_Project",
     liveUrl: null,
     image: smarthireImg,
@@ -213,19 +215,7 @@ export const PROJECTS_LIST = [
     image:verityaiImg,
     visualType: "verityai",
   },
-  {
-    id: "ecommerce",
-    title: "Simple E-Commerce Store",
-    repoName: "CodeAlpha_Simple_E-commernce_Store",
-    category: "Full-Stack & Web",
-    description:
-      "A simple e-commerce application with a web frontend and backend, product and order functionality, and PostgreSQL/Prisma support.",
-    technologies: ["Web Frontend", "Backend API", "PostgreSQL", "Prisma"],
-    githubUrl: "https://github.com/anand57577-lab/CodeAlpha_Simple_E-commernce_Store",
-    liveUrl: "https://aaa-store.onrender.com/",
-    image: ecommerceImg,
-    visualType: "ecommerce",
-  },
+  
   {
     id: "careerlens",
     title: "CareerLens Resume Analyzer",
@@ -266,4 +256,48 @@ export const PROJECTS_LIST = [
     image: catvsdogImg,
     visualType: "cnn",
   },
+
+  {
+    id: "ecommerce",
+    title: "Simple E-Commerce Store",
+    repoName: "Simple_E-commernce_Store",
+    category: "Full-Stack & Web",
+    description:
+      "A simple e-commerce application with a web frontend and backend, product and order functionality, and PostgreSQL/Prisma support.",
+    technologies: ["Web Frontend", "Backend - Nodejs", "PostgreSQL", "Prisma"],
+    githubUrl: "https://github.com/anand57577-lab/Simple_E-commernce_Store",
+    liveUrl: "https://aaa-store.onrender.com",
+    image: ecommerceImg,
+    visualType: "ecommerce",
+  },
+
+  {
+    id: "social-media-platform",
+    title: "AURA - social media platform",
+    repoName: "Aura_social_media_Platform",
+    category: "Full-Stack & Web",
+    description:
+      "A simple social media application with a web frontend and backend, user profiles, posts, and messaging functionality, and PostgreSQL/Prisma support.",
+    technologies: ["Web Frontend", "Backend - Nodejs", "PostgreSQL", "Prisma"],
+    githubUrl: "https://github.com/anand57577-lab/Aura_social_media_Platform",
+    liveUrl: "https://aura-space-app.vercel.app/",
+    image: AuraImg,
+    visualType: "social-media",
+  },
+
+  {
+    id: "communication-platform",
+    title: "Meetly - Real Time Communication Platform",
+    repoName: "Meetly_Real-Time-Communication-App",
+    category: "Full-Stack & Web",
+    description:
+      "A real-time communication platform with a web frontend and backend, chat functionality, and PostgreSQL/Prisma support.",
+    technologies: ["Frontend - React", "Backend - Nodejs", "PostgreSQL", "Prisma","Socket.io","WebRTC"],
+    githubUrl: "https://github.com/anand57577-lab/Meetly_Real-Time-Communication-App.git",
+    liveUrl: null,
+    image: MeetlyImg ,
+    visualType: "communication-platform",
+  },
+
+
 ];
