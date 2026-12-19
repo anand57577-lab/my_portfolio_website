@@ -12,7 +12,7 @@ import AuraImg from "../assets/Aura.png";
 import MeetlyImg from "../assets/Meetly.png";
 
 export const PROFILE = {
-  name: "S Anand",
+  name: "Anand S",
   shortName: "Anand",
   role: "Web Developer & AI Explorer",
   headline: "B.Tech CSE Undergraduate • Full-Stack & AI/ML Explorer",

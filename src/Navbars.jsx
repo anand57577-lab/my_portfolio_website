@@ -69,7 +69,7 @@ export default function Navbar() {
       <div className="container nav-inner">
         <a href="#Home" className="brand-mark" aria-label="S Anand Home">
           <span className="brand-bracket">&lt;</span>
-          <span className="brand-name">S Anand</span>
+          <span className="brand-name">Anand S</span>
           <span className="brand-bracket">/&gt;</span>
         </a>
 
