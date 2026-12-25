@@ -18,7 +18,7 @@ export default function Home() {
           <p className="hero-greeting">Hi, I&apos;m</p>
           <h1 className="hero-name">{PROFILE.name}</h1>
           <h2 className="hero-role">
-            Web Developer <span className="text-gradient">&amp; AI Explorer</span>
+            Full Stack Developer <span className="text-gradient">&amp; AI Enthusiast</span>
           </h2>
 
           <p className="hero-tagline">{PROFILE.tagline}</p>
@@ -41,7 +41,7 @@ export default function Home() {
               href={Resume}
               download="S_Anand_Resume.pdf"
               className="btn btn-ghost"
-              aria-label="Download S Anand Resume PDF"
+              aria-label="Download Anand S Resume PDF"
             >
               <i className="fa-solid fa-download" aria-hidden="true"></i>
               <span>Download CV</span>
@@ -103,7 +103,7 @@ export default function Home() {
             <img
               className="hero-portrait"
               src={dp1}
-              alt="Portrait of S Anand, Web Developer and AI Explorer"
+              alt="Portrait of Anand S, Full Stack Developer and AI Enthusiast"
               width="340"
               height="340"
             />

@@ -45,11 +45,12 @@ export default function About() {
 
         <div className="about-grid">
           <div className="about-story glass-card">
-            <h3 className="about-card-heading">Developer &amp; AI Explorer</h3>
-            <p className="about-bio">{PROFILE.aboutBio}</p>
-            <p className="about-bio">
-              From building influencer campaign analytics platforms and PostgreSQL-backed e-commerce stores to training CNN image classifiers and AI resume-intelligence tools, I focus on writing clean, maintainable code with thoughtful UI/UX.
-            </p>
+            <h3 className="about-card-heading">Full Stack Developer &amp; AI Enthusiast</h3>
+            {PROFILE.aboutParagraphs.map((paragraph, index) => (
+              <p key={index} className="about-bio">
+                {paragraph}
+              </p>
+            ))}
 
             <div className="about-meta-row">
               <div className="about-meta-item">

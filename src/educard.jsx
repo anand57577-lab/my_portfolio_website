@@ -32,7 +32,7 @@ export default function Educationcard({
               <span className="edu-period-badge">{period}</span>
               <span className="edu-grade-badge">{grade}</span>
             </div>
-            <h3 className="edu-institution">{institution}</h3>
+            <h4 className="edu-institution">{institution}</h4>
             <p className="edu-full-name">{fullInstitution}</p>
           </div>
         </div>

@@ -67,7 +67,7 @@ export default function Navbar() {
   return (
     <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
       <div className="container nav-inner">
-        <a href="#Home" className="brand-mark" aria-label="S Anand Home">
+        <a href="#Home" className="brand-mark" aria-label="Anand S Home">
           <span className="brand-bracket">&lt;</span>
           <span className="brand-name">Anand S</span>
           <span className="brand-bracket">/&gt;</span>
